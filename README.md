@@ -2,6 +2,8 @@
 
 Este proyecto es una API REST desarrollada en Laravel 12 para la gestión y procesamiento asíncrono de pedidos.
 
+![alt text](image.png)
+
 ## 🛠️ Tecnologías y Plus Técnicos
 - Laravel 12 + PHP 8.4
 - Livewire 3: Panel administrativo con actualización en tiempo real (Polling).
